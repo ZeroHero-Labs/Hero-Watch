@@ -11,29 +11,25 @@
 
 ## English
 
-Download **HeroWatch.exe** from Releases and run it on Windows x64. The .NET 10 runtime is bundled. For wider process access or to manage startup entries, tasks and services, choose **Run as administrator** and repeat the scan or selection in the new window. Unsaved results are cleared.
+If the CPU is busy while the PC is idle, start with **Scan processes**. Select a result and open **Evidence**. Where does the file live? What command launched it? Do you recognize the publisher? If the process returns after a reboot, check **Startup**.
 
-Start with **Scan processes** when a PC is unusually busy. Open **Startup** to check how a suspicious program might return after a reboot.
+For a suspicious download or Office document, use **Choose files**. **Full system scan** checks all ready drives. Hero Watch runs YARA-X rules locally and inspects Office macros. Legitimate files can trigger a match, and protected processes or inaccessible files can leave gaps.
 
-1. Use **Choose files** to inspect a download or Office document. **Full system scan** covers ready drives.
-2. Select a result and read **Evidence**. Check the path, command line and publisher before changing anything.
-3. Use **Quarantine** for a file you have confirmed is unwanted. Review **Entry backups** when restoring removed startup entries, services or scheduled tasks.
+Save your results before choosing **Run as administrator**. The new window starts fresh. Repeat the scan there if you need wider access. Only use **Quarantine** after checking the file. **Entry backups** lets you restore removed startup entries, services and scheduled tasks.
 
-The scanner uses offline YARA-X rules and Office macro analysis. A match is a lead to investigate. Legitimate software can match a rule, and inaccessible files or protected processes can limit coverage. A clean scan cannot rule out an infection.
-
-Third-party notices are included with the embedded runtime.
+HeroWatch.exe includes .NET 10 and third-party notices for Windows x64.
 
 ## العربية
 
-نزّل **HeroWatch.exe** من صفحة الإصدارات وشغّله على ويندوز 64 بت. البرنامج فيه بيئة تشغيل ‎.NET 10 ومش محتاج تثبيتها. لو محتاج تفحص عمليات محمية أو تعدّل عناصر بدء التشغيل والمهام والخدمات، اضغط **Run as administrator**. احفظ أي نتائج محتاجها قبل إعادة التشغيل، وبعدها كرّر الفحص أو الاختيار.
+لو سايب الجهاز من غير شغل والمعالج لسه مشغول، ابدأ بـ **Scan processes**. اختار النتيجة وافتح **Evidence**. بص على مكان الملف، والأمر اللي شغّله، واسم الناشر. لو البرنامج بيرجع كل ما تفتح الجهاز، راجع **Startup**.
 
-لو لاحظت استهلاكًا مرتفعًا للمعالج، ابدأ بفحص العمليات عبر **Scan processes**. افتح **Startup** لمعرفة ما قد يُعيد تشغيل البرنامج بعد إعادة تشغيل الجهاز.
+لو شاكك في مستند أوفيس أو ملف نزّلته، اختاره من **Choose files**. مش لازم تفحص الجهاز كله عشان ملف واحد. ولو محتاج تراجع كل الدرايفات الجاهزة، استخدم **Full system scan**.
 
-1. اختر **Choose files** لفحص ملف أو مستند أوفيس، أو **Full system scan** لفحص وحدات التخزين الجاهزة.
-2. اضغط على النتيجة واقرأ **Evidence**. راجع مسار الملف وأمر التشغيل والناشر قبل اتخاذ أي إجراء.
-3. استخدم **Quarantine** لعزل ملف تأكدت من خطورته. افتح **Entry backups** لمراجعة النسخ الاحتياطية لعناصر بدء التشغيل والخدمات والمهام المجدولة المحذوفة.
+البرنامج بيفحص الماكرو وبيشغّل قواعد YARA-X على جهازك. ممكن ملف سليم يطابق قاعدة، وممكن ويندوز يمنع قراءة ملفات أو عمليات محمية. راجع التفاصيل قبل ما تعزل الملف بـ **Quarantine**.
 
-تعمل الأداة بقواعد YARA-X محلية وتحلل وحدات الماكرو في أوفيس. قد تطابق البرامج السليمة بعض القواعد، وقد يتعذر فحص ملفات أو عمليات محمية. راجع الأدلة قبل الحذف.
+احفظ النتايج قبل ما تضغط **Run as administrator** لأن البرنامج هيفتح نافذة جديدة وهتحتاج تعيد الفحص. لو شلت خدمة أو مهمة مجدولة أو بند من بدء التشغيل وعايز ترجّعه، افتح **Entry backups**.
+
+شغّل HeroWatch.exe على ويندوز ٦٤ بت. ‎.NET 10 موجود جوّه الملف.
 
 ## Verify the download · التحقق من الملف
 
