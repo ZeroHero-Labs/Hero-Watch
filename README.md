@@ -3,7 +3,7 @@
 **Investigate signs of cryptocurrency mining on Windows**  
 فحص مؤشرات تعدين العملات الرقمية على ويندوز
 
-[Download for Windows x64 · تحميل البرنامج](https://github.com/sabryadham494-ship-it/Hero-Watch/releases/latest/download/HeroWatch.exe)   ·   [Release notes · الإصدار](https://github.com/sabryadham494-ship-it/Hero-Watch/releases/tag/v7.0.0)   ·   [English](#english)   ·   [العربية](#العربية)
+[Download for Windows x64 · تحميل البرنامج](https://github.com/ZeroHero-Labs/Hero-Watch/releases/latest/download/HeroWatch.exe)   ·   [Release notes · الإصدار](https://github.com/ZeroHero-Labs/Hero-Watch/releases/tag/v7.0.0)   ·   [English](#english)   ·   [العربية](#العربية)
 
 ![Hero Watch interface with illustrative data](Hero-Watch.png)
 
